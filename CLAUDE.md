@@ -50,7 +50,7 @@ The QR code stays up until the user hides it, on web and tvOS; no auto-hide (202
 
 ## App Store
 
-- Bundle ID `co.dgrlabs.flipflap`, ASC app `6761391738`, tvOS only, release-watch key `flipflap`. No supportbot guide.
+- Bundle ID `co.dgrlabs.flipflap`, ASC app `6761391738`, tvOS only, release-watch key `flipflap`. supportbot has a guide (`products/flipflap.md`), but Flip Flap is not an actively supported product.
 - Archive and upload: `docs/release.md`, "tvOS release process" (automatic signing with Xcode's signed-in account).
 - Older versions also read `READY_FOR_SALE`, so the newest version in that state is the live one.
 - tvOS build numbers are per version, but pick one no earlier build has used.
